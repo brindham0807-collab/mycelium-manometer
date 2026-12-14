@@ -225,4 +225,6 @@ Open [http://localhost:8000/](http://localhost:8000/) in your browser. Use lands
 
 ## Cinematic trailer
 
-The scenario-driven cinematic trailer is in development.
+The official **100-second cinematic trailer** is available in subtitled 4K UHD (3840 × 2160) at 60 FPS.
+
+[Download the subtitled 4K60 trailer](https://github.com/reena32/mycelium-manometer/releases/download/cinematic-trailer-v1.0/Mycelium-Manometer-Equilibrium-Cinematic-Subtitled-4K60.mp4) · [Cinematic Trailer v1.0 release](https://github.com/reena32/mycelium-manometer/releases/tag/cinematic-trailer-v1.0)
