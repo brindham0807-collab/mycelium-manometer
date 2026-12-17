@@ -12,7 +12,8 @@ Mycelium Manometer: Equilibrium is a deterministic 2D pressure puzzle set in a l
 | Original release | [v1.0.0](https://github.com/reena32/mycelium-manometer/releases/tag/v1.0.0) |
 | Patch release | [v1.0.1](https://github.com/reena32/mycelium-manometer/releases/tag/v1.0.1) · [Download ZIP](https://github.com/reena32/mycelium-manometer/releases/download/v1.0.1/Mycelium-Manometer-Equilibrium-1.0.1.zip) |
 | ZIP SHA-256 | `6e1a14260b71fd530861b78aedda199b8f9a75665c4b48181f64aac7e4b6c045` |
+| Cinematic trailer | [Cinematic Trailer v1.0](https://github.com/reena32/mycelium-manometer/releases/tag/cinematic-trailer-v1.0) · [Subtitled 4K60 MP4](https://github.com/reena32/mycelium-manometer/releases/download/cinematic-trailer-v1.0/Mycelium-Manometer-Equilibrium-Cinematic-Subtitled-4K60.mp4) |
 
 The public build completed six-star campaigns in Chrome on desktop and touch-emulated phone and tablet viewports. The test verified transfer settlement, spore interception and return, portrait interruption, audio recovery, and refresh. [Compatibility report and device matrix](COMPATIBILITY.md)
 
-Vanilla JavaScript, HTML, CSS, Canvas 2D, Web Audio, Vite, and the Node.js test runner. The static game has zero runtime package dependencies. Physical iOS, iPadOS, macOS Safari, Android, and independent human playtesting remain unverified. The cinematic trailer is in development.
+The game uses Vanilla JavaScript, HTML, CSS, Canvas 2D, Web Audio, Vite, and the Node.js test runner. The static game has zero runtime package dependencies. Physical iOS, iPadOS, macOS Safari, Android, and independent human playtesting remain unverified. The cinematic trailer is a separate media release; its specifications and QA evidence are in the [production record](CINEMATIC_TRAILER.md).
