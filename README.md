@@ -194,7 +194,7 @@ See the [game design](docs/GAME_DESIGN.md), [player guide](docs/PLAYER_GUIDE.md)
 
 ## Testing and quality assurance
 
-**Automated.** `npm test` passed **150 tests** with zero failures or skips. The suite includes the 143 original tests and seven compatibility regressions. It covers integer pressure and conservation, transfer validation and refunds, swept collisions and return paths, spore phases, room actions and progression, victory and defeat, presentation behavior, and audio settings and cue lifecycles.
+**Automated.** `npm test` passed **152 tests** with zero failures or skips. The suite includes 143 original tests, seven compatibility regressions, and two documentation-link checks. It covers integer pressure and conservation, transfer validation and refunds, swept collisions and return paths, spore phases, room actions and progression, victory and defeat, presentation behavior, audio settings and cue lifecycles, and the publication links used by the README and handoff docs.
 
 **v1.0.1 browser checks.** Public Chrome runs completed both rooms using mouse and emulated touch. Local verification also covered desktop keyboard and Firefox. Playwright WebKit exercised the silent fallback on Windows. Physical Safari, iOS, iPadOS, and Android testing remains pending. [Compatibility QA](docs/COMPATIBILITY.md)
 
