@@ -14,7 +14,7 @@ function extractLinks(markdown) {
 }
 
 test('README and handoff documentation reference existing local files', async () => {
-  const documents = ['README.md', 'docs/SUBMISSION.md', 'docs/CINEMATIC_TRAILER.md'];
+  const documents = ['README.md', 'docs/SUBMISSION.md', 'docs/CINEMATIC_TRAILER.md', 'docs/RELEASE_NOTES.md'];
   const localTargets = [];
 
   for (const document of documents) {
@@ -37,7 +37,7 @@ test('README and handoff documentation reference existing local files', async ()
 });
 
 test('the official trailer page and download stay consistent across release documents', async () => {
-  for (const document of ['README.md', 'docs/SUBMISSION.md', 'docs/CINEMATIC_TRAILER.md']) {
+  for (const document of ['README.md', 'docs/SUBMISSION.md', 'docs/CINEMATIC_TRAILER.md', 'docs/RELEASE_NOTES.md']) {
     const markdown = await readFile(path.join(root, document), 'utf8');
     assert.ok(markdown.includes(releaseUrl), `${document} must link the official trailer release`);
     assert.ok(markdown.includes(downloadUrl), `${document} must link the published subtitled 4K60 asset`);

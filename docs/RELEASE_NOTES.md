@@ -1,3 +1,15 @@
+# Cinematic Trailer v1.0
+
+The official game-only cinematic trailer is now available as a subtitled 4K UHD video at 60 FPS. The 100-second cut follows the approved scientific scenario and is distributed separately from the browser game.
+
+- [Watch or download the subtitled 4K60 trailer](https://github.com/reena32/mycelium-manometer/releases/download/cinematic-trailer-v1.0/Mycelium-Manometer-Equilibrium-Cinematic-Subtitled-4K60.mp4)
+- [Cinematic Trailer v1.0 release page](https://github.com/reena32/mycelium-manometer/releases/tag/cinematic-trailer-v1.0)
+- [Production specifications and verification](CINEMATIC_TRAILER.md)
+
+This media release does not change the game version, simulation rules, or browser build.
+
+---
+
 # Mycelium Manometer: Equilibrium 1.0.1
 
 This compatibility patch reflows the field and control panel on phones, tablets, and short laptop viewports. The compact layout includes touch-size gauge buttons and readable pressure values. Portrait rotation freezes the active room, including transfers and stabilization. The field resizes independently without changing the simulation.
